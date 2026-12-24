@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Fix issue compiling sha2 in debug mode (#946)
 
 ## 0.14.0 (2026-12-21)
 - Fix ACPI shutdown ([#931](https://github.com/vinc/moros/pull/931))
